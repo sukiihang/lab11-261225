@@ -15,9 +15,17 @@ int drawCard(void){
 }
 
 int calScore(int x,int y,int z){
+    if(x > 10){
+        x = 10;
+    }
+    if(y > 10){
+        y = 10;
+    }
+    if(z > 10){
+        z = 10;
+    }
     int a = x+y+z;
-    return a % 10;
-        
+    return a % 10;    
 }
 
 int findYugiAction(int s){	
